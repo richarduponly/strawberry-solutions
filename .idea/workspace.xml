@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36452503-1cf9-4a0e-88ac-3ed08a4874d8" name="Changes" comment="" />
+    <list default="true" id="36452503-1cf9-4a0e-88ac-3ed08a4874d8" name="Changes" comment="**Initial commit: set up Next.js project with Tailwind CSS, ESLint, and TypeScript configuration.**">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/page.tsx" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,6 +16,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "richarduponly"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/richarduponly/strawberry-solutions.git",
+    "accountId": "deeb6dd9-972d-47f5-814b-33afdfcb4e3a"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 8
 }]]></component>
@@ -60,11 +75,24 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1762464715350</updated>
-      <workItem from="1762464716317" duration="1710000" />
+      <workItem from="1762464716317" duration="2051000" />
     </task>
+    <task id="LOCAL-00001" summary="**Initial commit: set up Next.js project with Tailwind CSS, ESLint, and TypeScript configuration.**">
+      <option name="closed" value="true" />
+      <created>1762466505680</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1762466505680</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="**Initial commit: set up Next.js project with Tailwind CSS, ESLint, and TypeScript configuration.**" />
+    <option name="LAST_COMMIT_MESSAGE" value="**Initial commit: set up Next.js project with Tailwind CSS, ESLint, and TypeScript configuration.**" />
   </component>
 </project>
