@@ -140,7 +140,10 @@ export interface Translations {
         subtitle: string
         founderSection: {
             title: string
-            description: string
+            intro: string
+            background: string
+            why: string
+            result: string
         }
         approachSection: {
             title: string
@@ -327,25 +330,28 @@ export const translations: Record<Language, Translations> = {
             subtitle: 'Founded in 2022, Strawberry Solutions brings scientific rigor to digital marketing.',
             founderSection: {
                 title: 'Our Founder',
-                description: 'Strawberry Solutions was founded by [Founder Name], who holds a Master\'s degree in Biomedical Engineering and brings professional experience in clinical trial data analysis to the creator economy. The same rigorous methodologies used in medical research—statistical analysis, systematic testing, and evidence-based optimization—now drive measurable results for content creators.'
+                intro: 'Strawberry Solutions was founded in 2022 by Silke Sijmons, who holds a Master\'s degree in Biomedical Sciences from KU Leuven.',
+                background: 'As a Clinical Research Associate, Silke spent her days analyzing clinical trial data with statistical precision. The work was rigorous and methodical—exactly the kind of analytical challenge she loved.',
+                why: 'But there was a catch: in clinical trials, you can\'t change the variables. Protocols are fixed, changes move slowly, and impact takes years to measure. Silke wanted something different—she wanted to run the experiments herself, test different approaches, and see immediate results from optimization.',
+                result: 'That\'s why she founded Strawberry Solutions. Same analytical rigor, same systematic testing, same data-driven methodology—but now applied to creator marketing, where she can control the variables, iterate quickly, and drive measurable growth in real time.'
             },
             approachSection: {
                 title: 'Our Approach',
-                description: 'While most marketing agencies rely on intuition and best practices, we apply the precision of scientific methodology. Every strategy is backed by data, every campaign is systematically tested, and every decision is evidence-based. We treat your creator business with the same analytical rigor that advances medical breakthroughs.'
+                description: 'We treat every creator campaign like a controlled experiment. While most agencies rely on gut feeling and best practices, we apply the same rigorous methodology used in clinical research: systematic testing, statistical analysis, and evidence-based optimization. The difference? We have the freedom to iterate fast and optimize continuously.'
             },
             whyDifferentSection: {
                 title: 'Why We\'re Different',
                 point1: {
                     title: 'Clinical-Grade Analytics',
-                    desc: 'We apply statistical methods from medical research to decode platform algorithms and audience behavior.'
+                    desc: 'We apply statistical methods from biomedical research to decode platform algorithms and audience behavior with scientific precision.'
                 },
                 point2: {
-                    title: 'Systematic Testing',
-                    desc: 'Like clinical trials, we run controlled experiments to optimize every aspect of your content and marketing.'
+                    title: 'Rapid Experimentation',
+                    desc: 'Unlike clinical trials that take years, we run controlled tests and see results within days. Same rigor, faster iteration.'
                 },
                 point3: {
-                    title: 'Evidence-Based Strategy',
-                    desc: 'No guesswork. Every recommendation is supported by data analysis and proven through measurement.'
+                    title: 'Control the Variables',
+                    desc: 'We don\'t just analyze—we optimize. Every decision is backed by data, every change is measured, and every result drives the next experiment.'
                 }
             },
             cta: 'Ready to work with us?'
@@ -512,25 +518,28 @@ export const translations: Record<Language, Translations> = {
             subtitle: 'Opgericht in 2022, Strawberry Solutions brengt wetenschappelijke precisie naar digitale marketing.',
             founderSection: {
                 title: 'Onze Oprichter',
-                description: 'Strawberry Solutions werd opgericht door [Oprichter Naam], die een Master\'s degree in Biomedische Technologie heeft en professionele ervaring in klinische trial data-analyse naar de creator economie brengt. Dezelfde rigoureuze methodologieën die gebruikt worden in medisch onderzoek—statistische analyse, systematisch testen en evidence-based optimalisatie—zorgen nu voor meetbare resultaten voor content creators.'
+                intro: 'Strawberry Solutions werd opgericht in 2022 door Silke Sijmons, die een Master\'s degree in Biomedische Wetenschappen heeft van KU Leuven.',
+                background: 'Als Clinical Research Associate analyseerde Silke dagelijks klinische trial data met statistische precisie. Het werk was rigoureus en methodisch—precies het soort analytische uitdaging waar ze van hield.',
+                why: 'Maar er was een probleem: in klinische trials kun je de variabelen niet veranderen. Protocollen zijn vastgelegd, veranderingen gaan traag, en impact duurt jaren om te meten. Silke wilde iets anders—ze wilde zelf de experimenten uitvoeren, verschillende benaderingen testen, en directe resultaten zien van optimalisatie.',
+                result: 'Daarom richtte ze Strawberry Solutions op. Dezelfde analytische nauwkeurigheid, hetzelfde systematische testen, dezelfde data-gedreven methodologie—maar nu toegepast op creator marketing, waar ze de variabelen kan controleren, snel kan itereren, en meetbare groei in real-time kan realiseren.'
             },
             approachSection: {
                 title: 'Onze Aanpak',
-                description: 'Waar de meeste marketingbureaus vertrouwen op intuïtie en best practices, passen wij de precisie van wetenschappelijke methodologie toe. Elke strategie is gebaseerd op data, elke campagne wordt systematisch getest en elke beslissing is evidence-based. We behandelen uw creator business met dezelfde analytische nauwkeurigheid die medische doorbraken voortbrengt.'
+                description: 'We behandelen elke creator campagne als een gecontroleerd experiment. Waar de meeste bureaus vertrouwen op intuïtie en best practices, passen wij dezelfde rigoureuze methodologie toe die gebruikt wordt in klinisch onderzoek: systematisch testen, statistische analyse, en evidence-based optimalisatie. Het verschil? Wij hebben de vrijheid om snel te itereren en continu te optimaliseren.'
             },
             whyDifferentSection: {
                 title: 'Waarom Wij Anders Zijn',
                 point1: {
                     title: 'Klinische Analytics',
-                    desc: 'We passen statistische methoden uit medisch onderzoek toe om platform-algoritmes en publieksgedrag te ontcijferen.'
+                    desc: 'We passen statistische methoden uit biomedisch onderzoek toe om platform-algoritmes en publieksgedrag met wetenschappelijke precisie te ontcijferen.'
                 },
                 point2: {
-                    title: 'Systematisch Testen',
-                    desc: 'Net als klinische trials, voeren we gecontroleerde experimenten uit om elk aspect van uw content en marketing te optimaliseren.'
+                    title: 'Snelle Experimenten',
+                    desc: 'In tegenstelling tot klinische trials die jaren duren, voeren wij gecontroleerde tests uit en zien we binnen dagen resultaten. Zelfde nauwkeurigheid, snellere iteratie.'
                 },
                 point3: {
-                    title: 'Evidence-Based Strategie',
-                    desc: 'Geen giswerk. Elke aanbeveling wordt ondersteund door data-analyse en bewezen door metingen.'
+                    title: 'Controleer de Variabelen',
+                    desc: 'We analyseren niet alleen—we optimaliseren. Elke beslissing is gebaseerd op data, elke verandering wordt gemeten, en elk resultaat stuurt het volgende experiment aan.'
                 }
             },
             cta: 'Klaar om met ons te werken?'
@@ -697,25 +706,28 @@ export const translations: Record<Language, Translations> = {
             subtitle: 'Fondée en 2022, Strawberry Solutions apporte la rigueur scientifique au marketing numérique.',
             founderSection: {
                 title: 'Notre Fondatrice',
-                description: 'Strawberry Solutions a été fondée par [Nom de la Fondatrice], qui détient un Master en Ingénierie Biomédicale et apporte son expérience professionnelle en analyse de données d\'essais cliniques à l\'économie des créateurs. Les mêmes méthodologies rigoureuses utilisées dans la recherche médicale—analyse statistique, tests systématiques et optimisation basée sur les preuves—produisent maintenant des résultats mesurables pour les créateurs de contenu.'
+                intro: 'Strawberry Solutions a été fondée en 2022 par Silke Sijmons, qui détient un Master en Sciences Biomédicales de KU Leuven.',
+                background: 'En tant qu\'Associée de Recherche Clinique, Silke passait ses journées à analyser des données d\'essais cliniques avec une précision statistique. Le travail était rigoureux et méthodique—exactement le type de défi analytique qu\'elle adorait.',
+                why: 'Mais il y avait un problème : dans les essais cliniques, on ne peut pas changer les variables. Les protocoles sont fixes, les changements sont lents, et l\'impact prend des années à mesurer. Silke voulait quelque chose de différent—elle voulait mener les expériences elle-même, tester différentes approches, et voir des résultats immédiats de l\'optimisation.',
+                result: 'C\'est pourquoi elle a fondé Strawberry Solutions. Même rigueur analytique, mêmes tests systématiques, même méthodologie basée sur les données—mais maintenant appliquée au marketing des créateurs, où elle peut contrôler les variables, itérer rapidement, et générer une croissance mesurable en temps réel.'
             },
             approachSection: {
                 title: 'Notre Approche',
-                description: 'Alors que la plupart des agences de marketing s\'appuient sur l\'intuition et les meilleures pratiques, nous appliquons la précision de la méthodologie scientifique. Chaque stratégie est soutenue par des données, chaque campagne est testée systématiquement et chaque décision est basée sur des preuves. Nous traitons votre entreprise de créateur avec la même rigueur analytique qui fait progresser les percées médicales.'
+                description: 'Nous traitons chaque campagne de créateur comme une expérience contrôlée. Alors que la plupart des agences s\'appuient sur l\'intuition et les meilleures pratiques, nous appliquons la même méthodologie rigoureuse utilisée dans la recherche clinique : tests systématiques, analyse statistique et optimisation basée sur les preuves. La différence ? Nous avons la liberté d\'itérer rapidement et d\'optimiser continuellement.'
             },
             whyDifferentSection: {
                 title: 'Pourquoi Nous Sommes Différents',
                 point1: {
                     title: 'Analytiques de Qualité Clinique',
-                    desc: 'Nous appliquons des méthodes statistiques de la recherche médicale pour décoder les algorithmes de plateforme et le comportement de l\'audience.'
+                    desc: 'Nous appliquons des méthodes statistiques de la recherche biomédicale pour décoder les algorithmes de plateforme et le comportement de l\'audience avec une précision scientifique.'
                 },
                 point2: {
-                    title: 'Tests Systématiques',
-                    desc: 'Comme les essais cliniques, nous menons des expériences contrôlées pour optimiser chaque aspect de votre contenu et marketing.'
+                    title: 'Expérimentation Rapide',
+                    desc: 'Contrairement aux essais cliniques qui prennent des années, nous menons des tests contrôlés et voyons des résultats en quelques jours. Même rigueur, itération plus rapide.'
                 },
                 point3: {
-                    title: 'Stratégie Basée sur les Preuves',
-                    desc: 'Pas de conjecture. Chaque recommandation est soutenue par l\'analyse de données et prouvée par la mesure.'
+                    title: 'Contrôlez les Variables',
+                    desc: 'Nous n\'analysons pas seulement—nous optimisons. Chaque décision est soutenue par des données, chaque changement est mesuré, et chaque résultat guide la prochaine expérience.'
                 }
             },
             cta: 'Prêt à travailler avec nous?'

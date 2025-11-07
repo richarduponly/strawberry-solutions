@@ -83,19 +83,21 @@ export default function AboutPage(): JSX.Element {
                             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-100 mb-6 tracking-tight">
                                 {t.about.founderSection.title}
                             </h2>
-                            <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed mb-6">
-                                {t.about.founderSection.description}
-                            </p>
-                            {/* LinkedIn link placeholder - add once her LinkedIn is updated */}
-                            {/* <a
-                                href="https://linkedin.com/in/[profile]"
+                            <div className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed space-y-4">
+                                <p>{t.about.founderSection.intro}</p>
+                                <p>{t.about.founderSection.background}</p>
+                                <p>{t.about.founderSection.why}</p>
+                                <p>{t.about.founderSection.result}</p>
+                            </div>
+                            <a
+                                href="https://www.linkedin.com/in/silke-sijmons-940571198/"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="inline-flex items-center gap-2 text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 font-medium transition-colors"
+                                className="inline-flex items-center gap-2 text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 font-medium transition-colors mt-6"
                             >
                                 Connect on LinkedIn
                                 <ArrowRight className="h-4 w-4" />
-                            </a> */}
+                            </a>
                         </div>
 
                         <div className="mb-16">
