@@ -6,6 +6,7 @@ export interface Translations {
         services: string
         platforms: string
         process: string
+        about: string
         contact: string
         getStarted: string
     }
@@ -21,7 +22,7 @@ export interface Translations {
         cta2: string
         trust: {
             registered: string
-            euBased: string
+            since2022: string
             datadriven: string
         }
     }
@@ -133,6 +134,35 @@ export interface Translations {
         reject: string
         learnMore: string
     }
+    // About Page
+    about: {
+        title: string
+        subtitle: string
+        founderSection: {
+            title: string
+            description: string
+        }
+        approachSection: {
+            title: string
+            description: string
+        }
+        whyDifferentSection: {
+            title: string
+            point1: {
+                title: string
+                desc: string
+            }
+            point2: {
+                title: string
+                desc: string
+            }
+            point3: {
+                title: string
+                desc: string
+            }
+        }
+        cta: string
+    }
 }
 
 export const translations: Record<Language, Translations> = {
@@ -141,11 +171,12 @@ export const translations: Record<Language, Translations> = {
             services: 'Services',
             platforms: 'Platforms',
             process: 'Process',
+            about: 'About',
             contact: 'Contact',
             getStarted: 'Get Started'
         },
         hero: {
-            badge: 'Full-Service Digital Marketing Agency',
+            badge: 'Full-Service Digital Marketing Agency • Since 2022',
             title: {
                 part1: 'Strategic Marketing for',
                 part2: 'Content Creators'
@@ -155,7 +186,7 @@ export const translations: Record<Language, Translations> = {
             cta2: 'View Services',
             trust: {
                 registered: 'Registered Belgian BV',
-                euBased: 'EU-Based Operations',
+                since2022: 'Serving Creators Since 2022',
                 datadriven: 'Data-Driven Results'
             }
         },
@@ -282,7 +313,7 @@ export const translations: Record<Language, Translations> = {
                 companyNumber: 'Company Number: BE 0793.919.660'
             },
             copyright: '© 2025 Strawberry Solutions BV. All rights reserved.',
-            registered: 'Registered in Belgium • Company Number: BE 0793.919.660'
+            registered: 'Registered in Belgium • Company Number: BE 0793.919.660 • Founded 2022'
         },
         cookies: {
             title: 'We Value Your Privacy',
@@ -290,6 +321,34 @@ export const translations: Record<Language, Translations> = {
             accept: 'Accept All',
             reject: 'Reject All',
             learnMore: 'Learn More'
+        },
+        about: {
+            title: 'Data-Driven Marketing for the Creator Economy',
+            subtitle: 'Founded in 2022, Strawberry Solutions brings scientific rigor to digital marketing.',
+            founderSection: {
+                title: 'Our Founder',
+                description: 'Strawberry Solutions was founded by [Founder Name], who holds a Master\'s degree in Biomedical Engineering and brings professional experience in clinical trial data analysis to the creator economy. The same rigorous methodologies used in medical research—statistical analysis, systematic testing, and evidence-based optimization—now drive measurable results for content creators.'
+            },
+            approachSection: {
+                title: 'Our Approach',
+                description: 'While most marketing agencies rely on intuition and best practices, we apply the precision of scientific methodology. Every strategy is backed by data, every campaign is systematically tested, and every decision is evidence-based. We treat your creator business with the same analytical rigor that advances medical breakthroughs.'
+            },
+            whyDifferentSection: {
+                title: 'Why We\'re Different',
+                point1: {
+                    title: 'Clinical-Grade Analytics',
+                    desc: 'We apply statistical methods from medical research to decode platform algorithms and audience behavior.'
+                },
+                point2: {
+                    title: 'Systematic Testing',
+                    desc: 'Like clinical trials, we run controlled experiments to optimize every aspect of your content and marketing.'
+                },
+                point3: {
+                    title: 'Evidence-Based Strategy',
+                    desc: 'No guesswork. Every recommendation is supported by data analysis and proven through measurement.'
+                }
+            },
+            cta: 'Ready to work with us?'
         }
     },
     nl: {
@@ -297,11 +356,12 @@ export const translations: Record<Language, Translations> = {
             services: 'Diensten',
             platforms: 'Platforms',
             process: 'Proces',
+            about: 'Over Ons',
             contact: 'Contact',
             getStarted: 'Begin Nu'
         },
         hero: {
-            badge: 'Full-Service Digitaal Marketing Bureau',
+            badge: 'Full-Service Digitaal Marketing Bureau • Sinds 2022',
             title: {
                 part1: 'Strategische Marketing voor',
                 part2: 'Content Creators'
@@ -311,7 +371,7 @@ export const translations: Record<Language, Translations> = {
             cta2: 'Bekijk Diensten',
             trust: {
                 registered: 'Geregistreerde Belgische BV',
-                euBased: 'EU-Gebaseerde Activiteiten',
+                since2022: 'Creators Dienen Sinds 2022',
                 datadriven: 'Data-Gedreven Resultaten'
             }
         },
@@ -438,7 +498,7 @@ export const translations: Record<Language, Translations> = {
                 companyNumber: 'Ondernemingsnummer: BE 0793.919.660'
             },
             copyright: '© 2025 Strawberry Solutions BV. Alle rechten voorbehouden.',
-            registered: 'Geregistreerd in België • Ondernemingsnummer: BE 0793.919.660'
+            registered: 'Geregistreerd in België • Ondernemingsnummer: BE 0793.919.660 • Opgericht 2022'
         },
         cookies: {
             title: 'Wij Respecteren Uw Privacy',
@@ -446,6 +506,34 @@ export const translations: Record<Language, Translations> = {
             accept: 'Alles Accepteren',
             reject: 'Alles Weigeren',
             learnMore: 'Meer Info'
+        },
+        about: {
+            title: 'Data-Gedreven Marketing voor de Creator Economie',
+            subtitle: 'Opgericht in 2022, Strawberry Solutions brengt wetenschappelijke precisie naar digitale marketing.',
+            founderSection: {
+                title: 'Onze Oprichter',
+                description: 'Strawberry Solutions werd opgericht door [Oprichter Naam], die een Master\'s degree in Biomedische Technologie heeft en professionele ervaring in klinische trial data-analyse naar de creator economie brengt. Dezelfde rigoureuze methodologieën die gebruikt worden in medisch onderzoek—statistische analyse, systematisch testen en evidence-based optimalisatie—zorgen nu voor meetbare resultaten voor content creators.'
+            },
+            approachSection: {
+                title: 'Onze Aanpak',
+                description: 'Waar de meeste marketingbureaus vertrouwen op intuïtie en best practices, passen wij de precisie van wetenschappelijke methodologie toe. Elke strategie is gebaseerd op data, elke campagne wordt systematisch getest en elke beslissing is evidence-based. We behandelen uw creator business met dezelfde analytische nauwkeurigheid die medische doorbraken voortbrengt.'
+            },
+            whyDifferentSection: {
+                title: 'Waarom Wij Anders Zijn',
+                point1: {
+                    title: 'Klinische Analytics',
+                    desc: 'We passen statistische methoden uit medisch onderzoek toe om platform-algoritmes en publieksgedrag te ontcijferen.'
+                },
+                point2: {
+                    title: 'Systematisch Testen',
+                    desc: 'Net als klinische trials, voeren we gecontroleerde experimenten uit om elk aspect van uw content en marketing te optimaliseren.'
+                },
+                point3: {
+                    title: 'Evidence-Based Strategie',
+                    desc: 'Geen giswerk. Elke aanbeveling wordt ondersteund door data-analyse en bewezen door metingen.'
+                }
+            },
+            cta: 'Klaar om met ons te werken?'
         }
     },
     fr: {
@@ -453,11 +541,12 @@ export const translations: Record<Language, Translations> = {
             services: 'Services',
             platforms: 'Plateformes',
             process: 'Processus',
+            about: 'À Propos',
             contact: 'Contact',
             getStarted: 'Commencer'
         },
         hero: {
-            badge: 'Agence de Marketing Digital à Service Complet',
+            badge: 'Agence de Marketing Digital à Service Complet • Depuis 2022',
             title: {
                 part1: 'Marketing Stratégique pour',
                 part2: 'Créateurs de Contenu'
@@ -467,7 +556,7 @@ export const translations: Record<Language, Translations> = {
             cta2: 'Voir les Services',
             trust: {
                 registered: 'BV Belge Enregistrée',
-                euBased: 'Opérations Basées dans l\'UE',
+                since2022: 'Au Service des Créateurs Depuis 2022',
                 datadriven: 'Résultats Basés sur les Données'
             }
         },
@@ -594,7 +683,7 @@ export const translations: Record<Language, Translations> = {
                 companyNumber: 'Numéro d\'entreprise: BE 0793.919.660'
             },
             copyright: '© 2025 Strawberry Solutions BV. Tous droits réservés.',
-            registered: 'Enregistrée en Belgique • Numéro d\'entreprise: BE 0793.919.660'
+            registered: 'Enregistrée en Belgique • Numéro d\'entreprise: BE 0793.919.660 • Fondée 2022'
         },
         cookies: {
             title: 'Nous Respectons Votre Vie Privée',
@@ -602,6 +691,34 @@ export const translations: Record<Language, Translations> = {
             accept: 'Tout Accepter',
             reject: 'Tout Refuser',
             learnMore: 'En Savoir Plus'
+        },
+        about: {
+            title: 'Marketing Basé sur les Données pour l\'Économie des Créateurs',
+            subtitle: 'Fondée en 2022, Strawberry Solutions apporte la rigueur scientifique au marketing numérique.',
+            founderSection: {
+                title: 'Notre Fondatrice',
+                description: 'Strawberry Solutions a été fondée par [Nom de la Fondatrice], qui détient un Master en Ingénierie Biomédicale et apporte son expérience professionnelle en analyse de données d\'essais cliniques à l\'économie des créateurs. Les mêmes méthodologies rigoureuses utilisées dans la recherche médicale—analyse statistique, tests systématiques et optimisation basée sur les preuves—produisent maintenant des résultats mesurables pour les créateurs de contenu.'
+            },
+            approachSection: {
+                title: 'Notre Approche',
+                description: 'Alors que la plupart des agences de marketing s\'appuient sur l\'intuition et les meilleures pratiques, nous appliquons la précision de la méthodologie scientifique. Chaque stratégie est soutenue par des données, chaque campagne est testée systématiquement et chaque décision est basée sur des preuves. Nous traitons votre entreprise de créateur avec la même rigueur analytique qui fait progresser les percées médicales.'
+            },
+            whyDifferentSection: {
+                title: 'Pourquoi Nous Sommes Différents',
+                point1: {
+                    title: 'Analytiques de Qualité Clinique',
+                    desc: 'Nous appliquons des méthodes statistiques de la recherche médicale pour décoder les algorithmes de plateforme et le comportement de l\'audience.'
+                },
+                point2: {
+                    title: 'Tests Systématiques',
+                    desc: 'Comme les essais cliniques, nous menons des expériences contrôlées pour optimiser chaque aspect de votre contenu et marketing.'
+                },
+                point3: {
+                    title: 'Stratégie Basée sur les Preuves',
+                    desc: 'Pas de conjecture. Chaque recommandation est soutenue par l\'analyse de données et prouvée par la mesure.'
+                }
+            },
+            cta: 'Prêt à travailler avec nous?'
         }
     }
 }

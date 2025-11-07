@@ -2,6 +2,7 @@ import { Inter } from 'next/font/google'
 import { Metadata } from 'next'
 import './globals.css'
 import {JSX} from "react";
+import { LanguageProvider } from './LanguageContext'
 
 const inter = Inter({
     subsets: ['latin'],
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
         default: 'Strawberry Solutions BV - Strategic Marketing for Content Creators',
         template: '%s | Strawberry Solutions BV'
     },
-    description: 'Belgian digital marketing agency specializing in strategic marketing, audience growth, and monetization for content creators across YouTube, TikTok, Instagram, and podcasts.',
+    description: 'Belgian digital marketing agency specializing in strategic marketing, audience growth, and monetization for content creators across YouTube, TikTok, Instagram, and podcasts. Serving creators since 2022.',
     keywords: [
         'creator marketing',
         'content creator agency',
@@ -28,7 +29,8 @@ export const metadata: Metadata = {
         'Belgium marketing agency',
         'Mechelen',
         'creator business growth',
-        'multi-platform marketing'
+        'multi-platform marketing',
+        'data-driven marketing'
     ],
     authors: [{ name: 'Strawberry Solutions BV', url: 'https://getstrawberrysolutions.com' }],
     creator: 'Strawberry Solutions BV',
@@ -55,7 +57,7 @@ export const metadata: Metadata = {
         url: 'https://getstrawberrysolutions.com',
         siteName: 'Strawberry Solutions BV',
         title: 'Strawberry Solutions BV - Strategic Marketing for Content Creators',
-        description: 'Belgian digital marketing agency specializing in creator growth, monetization, and multi-platform content strategy.',
+        description: 'Belgian digital marketing agency specializing in creator growth, monetization, and multi-platform content strategy. Serving creators since 2022.',
         images: [
             {
                 url: 'https://getstrawberrysolutions.com/og-image.jpg',
@@ -69,7 +71,7 @@ export const metadata: Metadata = {
     twitter: {
         card: 'summary_large_image',
         title: 'Strawberry Solutions BV - Strategic Marketing for Content Creators',
-        description: 'Belgian digital marketing agency specializing in creator growth and monetization.',
+        description: 'Belgian digital marketing agency specializing in creator growth and monetization. Serving creators since 2022.',
         images: ['https://getstrawberrysolutions.com/og-image.jpg'],
         creator: '@StrawberrySolBV',
     },
@@ -89,7 +91,7 @@ export const metadata: Metadata = {
         'company-location': 'Mechelen, Belgium',
         'business-type': 'Digital Marketing Agency',
         'service-area': 'Global',
-        'founded': '2024',
+        'founded': '2022',
     },
 }
 
@@ -99,7 +101,7 @@ interface RootLayoutProps {
 
 export default function RootLayout({ children }: RootLayoutProps): JSX.Element {
     return (
-        <html lang="en" className={`scroll-smooth ${inter.variable}`}>
+        <html lang="en" className={`scroll-smooth ${inter.variable}`} suppressHydrationWarning>
         <head>
             <link rel="icon" href="/favicon.ico" sizes="any" />
             <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -120,8 +122,6 @@ export default function RootLayout({ children }: RootLayoutProps): JSX.Element {
                                     html.classList.remove('dark');
                                     html.style.colorScheme = 'light';
                                 }
-                                
-                                console.log('Initial theme from localStorage:', theme);
                             } catch (e) {
                                 console.error('Theme init error:', e);
                             }
@@ -129,8 +129,10 @@ export default function RootLayout({ children }: RootLayoutProps): JSX.Element {
                     `
             }} />
         </head>
-        <body className={inter.className}>
-        {children}
+        <body className={inter.className} suppressHydrationWarning>
+        <LanguageProvider>
+            {children}
+        </LanguageProvider>
         </body>
         </html>
     )

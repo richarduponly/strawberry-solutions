@@ -35,6 +35,9 @@ export default function ClientHome(): JSX.Element {
                         <a href="#process" className="text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium">
                             {t.nav.process}
                         </a>
+                        <Link href="/about" className="text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium">
+                            {t.nav.about}
+                        </Link>
                         <a href="#contact" className="text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium">
                             {t.nav.contact}
                         </a>
@@ -96,7 +99,7 @@ export default function ClientHome(): JSX.Element {
                                 </div>
                                 <div className="flex items-center gap-2">
                                     <CheckCircle className="h-4 w-4 text-blue-600 dark:text-blue-500" />
-                                    <span>{t.hero.trust.euBased}</span>
+                                    <span>{t.hero.trust.since2022}</span>
                                 </div>
                                 <div className="flex items-center gap-2">
                                     <CheckCircle className="h-4 w-4 text-blue-600 dark:text-blue-500" />
@@ -296,6 +299,11 @@ export default function ClientHome(): JSX.Element {
                                     <a href="#process" className="text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
                                         {t.nav.process}
                                     </a>
+                                </li>
+                                <li>
+                                    <Link href="/about" className="text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+                                        {t.nav.about}
+                                    </Link>
                                 </li>
                                 <li>
                                     <a href="#contact" className="text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
