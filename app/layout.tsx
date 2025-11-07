@@ -108,14 +108,24 @@ export default function RootLayout({ children }: RootLayoutProps): JSX.Element {
             <meta name="color-scheme" content="dark light" />
             <script dangerouslySetInnerHTML={{
                 __html: `
-                        try {
-                            const theme = localStorage.getItem('theme');
-                            if (theme === 'dark') {
-                                document.documentElement.classList.add('dark');
-                            } else {
-                                document.documentElement.classList.remove('dark');
+                        (function() {
+                            try {
+                                const theme = localStorage.getItem('theme');
+                                const html = document.documentElement;
+                                
+                                if (theme === 'dark') {
+                                    html.classList.add('dark');
+                                    html.style.colorScheme = 'dark';
+                                } else {
+                                    html.classList.remove('dark');
+                                    html.style.colorScheme = 'light';
+                                }
+                                
+                                console.log('Initial theme from localStorage:', theme);
+                            } catch (e) {
+                                console.error('Theme init error:', e);
                             }
-                        } catch (e) {}
+                        })();
                     `
             }} />
         </head>

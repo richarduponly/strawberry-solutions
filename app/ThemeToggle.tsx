@@ -8,8 +8,25 @@ export default function ThemeToggle(): JSX.Element {
     const { theme, toggleTheme } = useTheme()
 
     const handleClick = () => {
-        console.log('ThemeToggle clicked! Current theme:', theme)
+        console.log('=== THEME TOGGLE CLICKED ===')
+        console.log('Current theme:', theme)
+        console.log('HTML element before:', document.documentElement)
+        console.log('HTML classes before:', document.documentElement.className)
+        console.log('HTML classList before:', document.documentElement.classList.toString())
+
         toggleTheme()
+
+        // Check immediately after
+        setTimeout(() => {
+            console.log('HTML classes after (immediate):', document.documentElement.className)
+            console.log('Has dark class?', document.documentElement.classList.contains('dark'))
+        }, 0)
+
+        // Check after a delay
+        setTimeout(() => {
+            console.log('HTML classes after (100ms):', document.documentElement.className)
+            console.log('Has dark class?', document.documentElement.classList.contains('dark'))
+        }, 100)
     }
 
     return (

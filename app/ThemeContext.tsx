@@ -13,19 +13,27 @@ const ThemeContext = createContext<ThemeContextType | undefined>(undefined)
 
 export function ThemeProvider({ children }: { children: React.ReactNode }) {
     const [theme, setTheme] = useState<Theme>('light')
-    const [mounted, setMounted] = useState(false)
 
-    // Load theme from localStorage on mount
+    // Initialize theme immediately on mount
     useEffect(() => {
-        setMounted(true)
+        // Check localStorage first
         const savedTheme = localStorage.getItem('theme') as Theme
-        if (savedTheme && ['light', 'dark'].includes(savedTheme)) {
-            setTheme(savedTheme)
-            document.documentElement.classList.toggle('dark', savedTheme === 'dark')
+        const initialTheme = savedTheme && ['light', 'dark'].includes(savedTheme) ? savedTheme : 'light'
+
+        setTheme(initialTheme)
+
+        // Force apply the theme to HTML element
+        const html = document.documentElement
+        if (initialTheme === 'dark') {
+            html.classList.add('dark')
+            html.style.colorScheme = 'dark'
         } else {
-            // Default to light mode for banking/professional look
-            document.documentElement.classList.remove('dark')
+            html.classList.remove('dark')
+            html.style.colorScheme = 'light'
         }
+
+        console.log('Theme initialized to:', initialTheme)
+        console.log('HTML classes:', html.className)
     }, [])
 
     const toggleTheme = () => {
@@ -33,15 +41,19 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
         setTheme(newTheme)
         localStorage.setItem('theme', newTheme)
 
-        // Apply dark class to html element
+        // Force apply to HTML element
+        const html = document.documentElement
         if (newTheme === 'dark') {
-            document.documentElement.classList.add('dark')
+            html.classList.add('dark')
+            html.style.colorScheme = 'dark'
         } else {
-            document.documentElement.classList.remove('dark')
+            html.classList.remove('dark')
+            html.style.colorScheme = 'light'
         }
 
         console.log('Theme toggled to:', newTheme)
-        console.log('HTML classes:', document.documentElement.className)
+        console.log('HTML classes after toggle:', html.className)
+        console.log('HTML element:', html)
     }
 
     return (

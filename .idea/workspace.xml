@@ -4,16 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36452503-1cf9-4a0e-88ac-3ed08a4874d8" name="Changes" comment="Add cookie consent banner with multilingual support&#10;&#10;- Implemented `CookieConsent.tsx` for user privacy notifications and cookie preferences.&#10;- Extended `translations.ts` to include multilingual content for cookie consent.&#10;- Updated `ClientHome.tsx` to integrate the cookie consent banner.&#10;- Modified `.idea/workspace.xml` to reflect related changes.">
-      <change afterPath="$PROJECT_DIR$/app/ThemeContext.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/ThemeToggle.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tailwind.config.ts" afterDir="false" />
+    <list default="true" id="36452503-1cf9-4a0e-88ac-3ed08a4874d8" name="Changes" comment="Add dark mode support and unify theming configurations&#10;&#10;- Introduced `ThemeToggle` component for dynamic theme switching.&#10;- Updated `ClientHome.tsx` for seamless light/dark mode transitions.&#10;- Added `tailwind.config.ts` with extended color palettes for theming.&#10;- Optimized service cards rendering with dynamic theming">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ClientHome.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/ClientHome.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/CookieConsent.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/CookieConsent.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/LanguageSwitcher.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/LanguageSwitcher.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/globals.css" beforeDir="false" afterPath="$PROJECT_DIR$/app/globals.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/page.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/ThemeContext.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/ThemeContext.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -125,7 +118,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762475725314</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Add dark mode support and unify theming configurations&#10;&#10;- Introduced `ThemeToggle` component for dynamic theme switching.&#10;- Updated `ClientHome.tsx` for seamless light/dark mode transitions.&#10;- Added `tailwind.config.ts` with extended color palettes for theming.&#10;- Optimized service cards rendering with dynamic theming adjustments.">
+      <option name="closed" value="true" />
+      <created>1762477441571</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1762477441571</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -138,6 +139,7 @@
     <MESSAGE value="Introduce multilingual support and enhance client home structure&#10;&#10;- Added `LanguageSwitcher.tsx` for selecting application language.&#10;- Implemented `LanguageContext.tsx` for centralized language management.&#10;- Created `translations.ts` to store multilingual content.&#10;- Developed `ClientHome.tsx` with" />
     <MESSAGE value="Introduce multilingual support and enhance client home structure&#10;&#10;- Added `LanguageSwitcher.tsx` for selecting application language.&#10;- Implemented `LanguageContext.tsx` for centralized language management.&#10;- Created `translations.ts` to store multilingual content.&#10;- Developed `ClientHome.tsx` with` to account for new files and configurations." />
     <MESSAGE value="Add cookie consent banner with multilingual support&#10;&#10;- Implemented `CookieConsent.tsx` for user privacy notifications and cookie preferences.&#10;- Extended `translations.ts` to include multilingual content for cookie consent.&#10;- Updated `ClientHome.tsx` to integrate the cookie consent banner.&#10;- Modified `.idea/workspace.xml` to reflect related changes." />
-    <option name="LAST_COMMIT_MESSAGE" value="Add cookie consent banner with multilingual support&#10;&#10;- Implemented `CookieConsent.tsx` for user privacy notifications and cookie preferences.&#10;- Extended `translations.ts` to include multilingual content for cookie consent.&#10;- Updated `ClientHome.tsx` to integrate the cookie consent banner.&#10;- Modified `.idea/workspace.xml` to reflect related changes." />
+    <MESSAGE value="Add dark mode support and unify theming configurations&#10;&#10;- Introduced `ThemeToggle` component for dynamic theme switching.&#10;- Updated `ClientHome.tsx` for seamless light/dark mode transitions.&#10;- Added `tailwind.config.ts` with extended color palettes for theming.&#10;- Optimized service cards rendering with dynamic theming" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add dark mode support and unify theming configurations&#10;&#10;- Introduced `ThemeToggle` component for dynamic theme switching.&#10;- Updated `ClientHome.tsx` for seamless light/dark mode transitions.&#10;- Added `tailwind.config.ts` with extended color palettes for theming.&#10;- Optimized service cards rendering with dynamic theming" />
   </component>
 </project>
