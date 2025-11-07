@@ -4,15 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36452503-1cf9-4a0e-88ac-3ed08a4874d8" name="Changes" comment="**Initial commit: set up Next.js project with Tailwind CSS, ESLint, and TypeScript configuration.**">
-      <change afterPath="$PROJECT_DIR$/app/imprint.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/imprint/page.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/privacy.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/privacy/page.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/terms.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/terms/page.tsx" afterDir="false" />
+    <list default="true" id="36452503-1cf9-4a0e-88ac-3ed08a4874d8" name="Changes" comment="Add imprint, privacy policy, and terms pages&#10;&#10;- Created `app/imprint/page.tsx`, `app/privacy/page.tsx`, and `app/terms/page.tsx` with full content and styled layouts.&#10;- Updated `.idea/workspace.xml` to reflect newly added files and related configurations.">
+      <change afterPath="$PROJECT_DIR$/app/ClientHome.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/LanguageContext.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/LanguageSwitcher.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/translations.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/layout.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/page.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -98,7 +95,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762466505680</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Add imprint, privacy policy, and terms pages&#10;&#10;- Created `app/imprint/page.tsx`, `app/privacy/page.tsx`, and `app/terms/page.tsx` with full content and styled layouts.&#10;- Updated `.idea/workspace.xml` to reflect newly added files and related configurations.">
+      <option name="closed" value="true" />
+      <created>1762474275956</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1762474275956</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -106,6 +111,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="**Initial commit: set up Next.js project with Tailwind CSS, ESLint, and TypeScript configuration.**" />
-    <option name="LAST_COMMIT_MESSAGE" value="**Initial commit: set up Next.js project with Tailwind CSS, ESLint, and TypeScript configuration.**" />
+    <MESSAGE value="Update project structure and content  &#10;&#10;- Revamped `app/page.tsx` with new sections: Services, Platforms, and Process.  &#10;- Enhanced service descriptions and added new icons for better visual hierarchy.  &#10;- Adjusted navigation links and updated hero content for improved messaging.  &#10;- Updated `.idea/workspace.xml` to include recent changes in project configurations." />
+    <MESSAGE value="Add imprint, privacy policy, and terms pages&#10;&#10;- Created `app/imprint/page.tsx`, `app/privacy/page.tsx`, and `app/terms/page.tsx` with full content and styled layouts.&#10;- Updated `.idea/workspace.xml` to reflect newly added files and related configurations." />
+    <option name="LAST_COMMIT_MESSAGE" value="Add imprint, privacy policy, and terms pages&#10;&#10;- Created `app/imprint/page.tsx`, `app/privacy/page.tsx`, and `app/terms/page.tsx` with full content and styled layouts.&#10;- Updated `.idea/workspace.xml` to reflect newly added files and related configurations." />
   </component>
 </project>
