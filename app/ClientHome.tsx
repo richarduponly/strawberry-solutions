@@ -4,7 +4,6 @@ import Link from 'next/link'
 import { ArrowRight, Mail, Video, TrendingUp, DollarSign, BarChart3, Handshake, MessageSquare, Youtube, Music, Instagram, Radio, Gamepad2, Twitter, Search, Target, CheckCircle } from 'lucide-react'
 import {JSX} from "react"
 import LanguageSwitcher from './LanguageSwitcher'
-import ThemeToggle from './ThemeToggle'
 import { useLanguage } from './LanguageContext'
 import CookieConsent from './CookieConsent'
 
@@ -42,7 +41,6 @@ export default function ClientHome(): JSX.Element {
                     </nav>
 
                     <div className="flex items-center gap-3">
-                        <ThemeToggle />
                         <LanguageSwitcher />
                         <a href="#contact">
                             <button className="px-4 py-2 bg-blue-600 hover:bg-blue-700 dark:bg-blue-500 dark:hover:bg-blue-600 text-white border border-blue-500 dark:border-blue-400 hover:border-blue-400 transition-all rounded-lg font-medium flex items-center gap-2 shadow-lg shadow-blue-500/20">
