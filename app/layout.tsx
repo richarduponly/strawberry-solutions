@@ -3,37 +3,93 @@ import { Metadata } from 'next'
 import './globals.css'
 import {JSX} from "react";
 
-const inter = Inter({ subsets: ['latin'] })
+const inter = Inter({
+    subsets: ['latin'],
+    display: 'swap',
+    variable: '--font-inter',
+})
 
 export const metadata: Metadata = {
-    title: 'Strawberry Solutions BV - Strategic Marketing for Creators',
-    description: 'Strategic marketing and data-driven growth for content creators. Expert content strategy, community management, and growth solutions.',
-    keywords: 'creator marketing, content creation, digital marketing, influencer marketing, brand growth, Belgium',
-    authors: [{ name: 'Strawberry Solutions BV' }],
+    title: {
+        default: 'Strawberry Solutions BV - Strategic Marketing for Content Creators',
+        template: '%s | Strawberry Solutions BV'
+    },
+    description: 'Belgian digital marketing agency specializing in strategic marketing, audience growth, and monetization for content creators across YouTube, TikTok, Instagram, and podcasts.',
+    keywords: [
+        'creator marketing',
+        'content creator agency',
+        'digital marketing Belgium',
+        'YouTube marketing',
+        'TikTok marketing',
+        'influencer marketing',
+        'content strategy',
+        'creator monetization',
+        'social media marketing',
+        'Belgium marketing agency',
+        'Mechelen',
+        'creator business growth',
+        'multi-platform marketing'
+    ],
+    authors: [{ name: 'Strawberry Solutions BV', url: 'https://getstrawberrysolutions.com' }],
     creator: 'Strawberry Solutions BV',
     publisher: 'Strawberry Solutions BV',
-    robots: 'index, follow',
+    formatDetection: {
+        email: false,
+        address: false,
+        telephone: false,
+    },
+    robots: {
+        index: true,
+        follow: true,
+        googleBot: {
+            index: true,
+            follow: true,
+            'max-video-preview': -1,
+            'max-image-preview': 'large',
+            'max-snippet': -1,
+        },
+    },
     openGraph: {
-        title: 'Strawberry Solutions BV - Strategic Marketing for Creators',
-        description: 'Strategic marketing and data-driven growth for content creators.',
+        type: 'website',
+        locale: 'en_US',
         url: 'https://getstrawberrysolutions.com',
         siteName: 'Strawberry Solutions BV',
-        locale: 'en_US',
-        type: 'website',
+        title: 'Strawberry Solutions BV - Strategic Marketing for Content Creators',
+        description: 'Belgian digital marketing agency specializing in creator growth, monetization, and multi-platform content strategy.',
         images: [
             {
                 url: 'https://getstrawberrysolutions.com/og-image.jpg',
                 width: 1200,
                 height: 630,
-                alt: 'Strawberry Solutions BV - Marketing Excellence',
+                alt: 'Strawberry Solutions BV - Creator Marketing Agency',
+                type: 'image/jpeg',
             },
         ],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Strawberry Solutions BV - Strategic Marketing for Creators',
-        description: 'Strategic marketing and data-driven growth for content creators.',
+        title: 'Strawberry Solutions BV - Strategic Marketing for Content Creators',
+        description: 'Belgian digital marketing agency specializing in creator growth and monetization.',
         images: ['https://getstrawberrysolutions.com/og-image.jpg'],
+        creator: '@StrawberrySolBV',
+    },
+    alternates: {
+        canonical: 'https://getstrawberrysolutions.com',
+    },
+    category: 'Digital Marketing',
+    classification: 'Business',
+    verification: {
+        // Add your verification codes here when available
+        // google: 'your-google-verification-code',
+        // yandex: 'your-yandex-verification-code',
+        // bing: 'your-bing-verification-code',
+    },
+    other: {
+        'company-name': 'Strawberry Solutions BV',
+        'company-location': 'Mechelen, Belgium',
+        'business-type': 'Digital Marketing Agency',
+        'service-area': 'Global',
+        'founded': '2024',
     },
 }
 
@@ -43,8 +99,17 @@ interface RootLayoutProps {
 
 export default function RootLayout({ children }: RootLayoutProps): JSX.Element {
     return (
-        <html lang="en" className="scroll-smooth">
-        <body className={inter.className}>{children}</body>
+        <html lang="en" className={`scroll-smooth ${inter.variable}`}>
+        <head>
+            <link rel="icon" href="/favicon.ico" sizes="any" />
+            <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+            <link rel="manifest" href="/manifest.json" />
+            <meta name="theme-color" content="#000000" />
+            <meta name="color-scheme" content="dark" />
+        </head>
+        <body className={inter.className}>
+        {children}
+        </body>
         </html>
     )
 }

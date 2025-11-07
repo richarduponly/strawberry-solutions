@@ -5,7 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="36452503-1cf9-4a0e-88ac-3ed08a4874d8" name="Changes" comment="**Initial commit: set up Next.js project with Tailwind CSS, ESLint, and TypeScript configuration.**">
+      <change afterPath="$PROJECT_DIR$/app/imprint.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/imprint/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/privacy.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/privacy/page.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/terms.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/terms/page.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/layout.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/page.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -16,21 +23,21 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "richarduponly"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;richarduponly&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/richarduponly/strawberry-solutions.git",
-    "accountId": "deeb6dd9-972d-47f5-814b-33afdfcb4e3a"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/richarduponly/strawberry-solutions.git&quot;,
+    &quot;accountId&quot;: &quot;deeb6dd9-972d-47f5-814b-33afdfcb4e3a&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 8
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
   <component name="ProjectId" id="357cn7jTJJKckr9PDq8GczB8Dli" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -46,6 +53,7 @@
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "main",
     "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/Users/backstage/WebstormProjects/strawberry-solutions/app/terms",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -57,6 +65,11 @@
   }
 }]]></component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/app/terms" />
+      <recent name="$PROJECT_DIR$/app/privacy" />
+      <recent name="$PROJECT_DIR$/app/imprint" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
     </key>
