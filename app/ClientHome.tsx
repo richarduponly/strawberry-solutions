@@ -5,6 +5,7 @@ import { ArrowRight, Mail, Video, TrendingUp, DollarSign, BarChart3, Handshake, 
 import {JSX} from "react"
 import LanguageSwitcher from './LanguageSwitcher'
 import { useLanguage } from './LanguageContext'
+import CookieConsent from './CookieConsent'
 
 export default function ClientHome(): JSX.Element {
     const { t } = useLanguage()
@@ -409,6 +410,9 @@ export default function ClientHome(): JSX.Element {
                     </div>
                 </div>
             </footer>
+
+            {/* Cookie Consent Banner */}
+            <CookieConsent />
         </main>
     )
 }

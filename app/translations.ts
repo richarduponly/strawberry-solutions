@@ -125,6 +125,14 @@ export interface Translations {
         copyright: string
         registered: string
     }
+    // Cookie Consent
+    cookies: {
+        title: string
+        message: string
+        accept: string
+        reject: string
+        learnMore: string
+    }
 }
 
 export const translations: Record<Language, Translations> = {
@@ -275,6 +283,13 @@ export const translations: Record<Language, Translations> = {
             },
             copyright: '© 2025 Strawberry Solutions BV. All rights reserved.',
             registered: 'Registered in Belgium • Company Number: BE 0793.919.660'
+        },
+        cookies: {
+            title: 'We Value Your Privacy',
+            message: 'We use cookies to enhance your browsing experience and analyze our traffic. By clicking "Accept All", you consent to our use of cookies.',
+            accept: 'Accept All',
+            reject: 'Reject All',
+            learnMore: 'Learn More'
         }
     },
     nl: {
@@ -424,6 +439,13 @@ export const translations: Record<Language, Translations> = {
             },
             copyright: '© 2025 Strawberry Solutions BV. Alle rechten voorbehouden.',
             registered: 'Geregistreerd in België • Ondernemingsnummer: BE 0793.919.660'
+        },
+        cookies: {
+            title: 'Wij Respecteren Uw Privacy',
+            message: 'We gebruiken cookies om uw browse-ervaring te verbeteren en ons verkeer te analyseren. Door op "Alles Accepteren" te klikken, stemt u in met ons gebruik van cookies.',
+            accept: 'Alles Accepteren',
+            reject: 'Alles Weigeren',
+            learnMore: 'Meer Info'
         }
     },
     fr: {
@@ -573,6 +595,13 @@ export const translations: Record<Language, Translations> = {
             },
             copyright: '© 2025 Strawberry Solutions BV. Tous droits réservés.',
             registered: 'Enregistrée en Belgique • Numéro d\'entreprise: BE 0793.919.660'
+        },
+        cookies: {
+            title: 'Nous Respectons Votre Vie Privée',
+            message: 'Nous utilisons des cookies pour améliorer votre expérience de navigation et analyser notre trafic. En cliquant sur "Tout Accepter", vous consentez à notre utilisation des cookies.',
+            accept: 'Tout Accepter',
+            reject: 'Tout Refuser',
+            learnMore: 'En Savoir Plus'
         }
     }
 }
