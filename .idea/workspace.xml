@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36452503-1cf9-4a0e-88ac-3ed08a4874d8" name="Changes" comment="Add &quot;About&quot; page and enhance multilingual support&#10;&#10;- Created `app/about/page.tsx` for the &quot;About&quot; section.&#10;- Updated navigation in `ClientHome.tsx` to include the &quot;About&quot; page link.&#10;- Extended `translations.ts` with new entries for the &quot;About&quot; page and updated existing keys like `hero.trust.since2022`.">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/about/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/about/page.tsx" afterDir="false" />
-    </list>
+    <list default="true" id="36452503-1cf9-4a0e-88ac-3ed08a4874d8" name="Changes" comment="Update &quot;About&quot; page content and improve multilingual support&#10;&#10;- Enhanced `app/about/page.tsx` with expanded founder details and LinkedIn link.&#10;- Improved translations in `translations.ts` by restructuring keys under `founderSection`.&#10;- Updated Dutch and French translations to include new multilingual content." />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -150,7 +147,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762509241128</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="Update &quot;About&quot; page content and improve multilingual support&#10;&#10;- Enhanced `app/about/page.tsx` with expanded founder details and LinkedIn link.&#10;- Improved translations in `translations.ts` by restructuring keys under `founderSection`.&#10;- Updated Dutch and French translations to include new multilingual content.">
+      <option name="closed" value="true" />
+      <created>1762514291764</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1762514291764</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -166,6 +171,7 @@
     <MESSAGE value="Add dark mode support and unify theming configurations&#10;&#10;- Introduced `ThemeToggle` component for dynamic theme switching.&#10;- Updated `ClientHome.tsx` for seamless light/dark mode transitions.&#10;- Added `tailwind.config.ts` with extended color palettes for theming.&#10;- Optimized service cards rendering with dynamic theming" />
     <MESSAGE value="Remove `ThemeToggle` from `ClientHome.tsx` and update tasks in project configuration" />
     <MESSAGE value="Add &quot;About&quot; page and enhance multilingual support&#10;&#10;- Created `app/about/page.tsx` for the &quot;About&quot; section.&#10;- Updated navigation in `ClientHome.tsx` to include the &quot;About&quot; page link.&#10;- Extended `translations.ts` with new entries for the &quot;About&quot; page and updated existing keys like `hero.trust.since2022`." />
-    <option name="LAST_COMMIT_MESSAGE" value="Add &quot;About&quot; page and enhance multilingual support&#10;&#10;- Created `app/about/page.tsx` for the &quot;About&quot; section.&#10;- Updated navigation in `ClientHome.tsx` to include the &quot;About&quot; page link.&#10;- Extended `translations.ts` with new entries for the &quot;About&quot; page and updated existing keys like `hero.trust.since2022`." />
+    <MESSAGE value="Update &quot;About&quot; page content and improve multilingual support&#10;&#10;- Enhanced `app/about/page.tsx` with expanded founder details and LinkedIn link.&#10;- Improved translations in `translations.ts` by restructuring keys under `founderSection`.&#10;- Updated Dutch and French translations to include new multilingual content." />
+    <option name="LAST_COMMIT_MESSAGE" value="Update &quot;About&quot; page content and improve multilingual support&#10;&#10;- Enhanced `app/about/page.tsx` with expanded founder details and LinkedIn link.&#10;- Improved translations in `translations.ts` by restructuring keys under `founderSection`.&#10;- Updated Dutch and French translations to include new multilingual content." />
   </component>
 </project>
