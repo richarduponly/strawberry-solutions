@@ -43,23 +43,23 @@ export default function CookieConsent(): JSX.Element | null {
                 isVisible ? 'translate-y-0 opacity-100' : 'translate-y-full opacity-0'
             }`}
         >
-            <div className="bg-gray-900/95 backdrop-blur-lg border-t border-gray-800 shadow-2xl">
+            <div className="bg-white/95 dark:bg-gray-900/95 backdrop-blur-lg border-t border-gray-200 dark:border-gray-800 shadow-2xl">
                 <div className="container mx-auto px-4 lg:px-6 py-6">
                     <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
                         {/* Content */}
                         <div className="flex items-start gap-4 flex-1">
                             <div className="flex-shrink-0 mt-1">
-                                <Cookie className="h-6 w-6 text-purple-400" />
+                                <Cookie className="h-6 w-6 text-blue-600 dark:text-blue-400" />
                             </div>
                             <div className="flex-1">
-                                <h3 className="text-white font-semibold mb-2 text-lg">
+                                <h3 className="text-gray-900 dark:text-white font-semibold mb-2 text-lg">
                                     {t.cookies.title}
                                 </h3>
-                                <p className="text-gray-400 text-sm leading-relaxed">
+                                <p className="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">
                                     {t.cookies.message}{' '}
                                     <Link
                                         href="/privacy"
-                                        className="text-purple-400 hover:text-purple-300 underline transition-colors"
+                                        className="text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 underline transition-colors"
                                     >
                                         {t.cookies.learnMore}
                                     </Link>
@@ -71,13 +71,13 @@ export default function CookieConsent(): JSX.Element | null {
                         <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
                             <button
                                 onClick={handleReject}
-                                className="px-6 py-3 bg-gray-800 hover:bg-gray-700 text-white border border-gray-700 hover:border-gray-600 rounded-lg font-medium transition-all text-sm whitespace-nowrap"
+                                className="px-6 py-3 bg-gray-200 dark:bg-gray-800 hover:bg-gray-300 dark:hover:bg-gray-700 text-gray-900 dark:text-white border border-gray-300 dark:border-gray-700 hover:border-gray-400 dark:hover:border-gray-600 rounded-lg font-medium transition-all text-sm whitespace-nowrap"
                             >
                                 {t.cookies.reject}
                             </button>
                             <button
                                 onClick={handleAccept}
-                                className="px-6 py-3 bg-gradient-to-r from-purple-600 to-purple-700 hover:from-purple-700 hover:to-purple-800 text-white rounded-lg font-medium shadow-lg shadow-purple-500/25 transition-all text-sm whitespace-nowrap"
+                                className="px-6 py-3 bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 dark:from-blue-500 dark:to-blue-600 dark:hover:from-blue-600 dark:hover:to-blue-700 text-white rounded-lg font-medium shadow-lg shadow-blue-500/25 dark:shadow-blue-500/20 transition-all text-sm whitespace-nowrap"
                             >
                                 {t.cookies.accept}
                             </button>

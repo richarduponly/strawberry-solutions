@@ -4,10 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="36452503-1cf9-4a0e-88ac-3ed08a4874d8" name="Changes" comment="Introduce multilingual support and enhance client home structure&#10;&#10;- Added `LanguageSwitcher.tsx` for selecting application language.&#10;- Implemented `LanguageContext.tsx` for centralized language management.&#10;- Created `translations.ts` to store multilingual content.&#10;- Developed `ClientHome.tsx` with">
-      <change afterPath="$PROJECT_DIR$/app/CookieConsent.tsx" afterDir="false" />
+    <list default="true" id="36452503-1cf9-4a0e-88ac-3ed08a4874d8" name="Changes" comment="Add cookie consent banner with multilingual support&#10;&#10;- Implemented `CookieConsent.tsx` for user privacy notifications and cookie preferences.&#10;- Extended `translations.ts` to include multilingual content for cookie consent.&#10;- Updated `ClientHome.tsx` to integrate the cookie consent banner.&#10;- Modified `.idea/workspace.xml` to reflect related changes.">
+      <change afterPath="$PROJECT_DIR$/app/ThemeContext.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app/ThemeToggle.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tailwind.config.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/translations.ts" beforeDir="false" afterPath="$PROJECT_DIR$/app/translations.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/ClientHome.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/ClientHome.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/CookieConsent.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/CookieConsent.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/LanguageSwitcher.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/LanguageSwitcher.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/globals.css" beforeDir="false" afterPath="$PROJECT_DIR$/app/globals.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/page.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -111,7 +117,15 @@
       <option name="project" value="LOCAL" />
       <updated>1762475364313</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Add cookie consent banner with multilingual support&#10;&#10;- Implemented `CookieConsent.tsx` for user privacy notifications and cookie preferences.&#10;- Extended `translations.ts` to include multilingual content for cookie consent.&#10;- Updated `ClientHome.tsx` to integrate the cookie consent banner.&#10;- Modified `.idea/workspace.xml` to reflect related changes.">
+      <option name="closed" value="true" />
+      <created>1762475725314</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1762475725314</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -122,6 +136,8 @@
     <MESSAGE value="Update project structure and content  &#10;&#10;- Revamped `app/page.tsx` with new sections: Services, Platforms, and Process.  &#10;- Enhanced service descriptions and added new icons for better visual hierarchy.  &#10;- Adjusted navigation links and updated hero content for improved messaging.  &#10;- Updated `.idea/workspace.xml` to include recent changes in project configurations." />
     <MESSAGE value="Add imprint, privacy policy, and terms pages&#10;&#10;- Created `app/imprint/page.tsx`, `app/privacy/page.tsx`, and `app/terms/page.tsx` with full content and styled layouts.&#10;- Updated `.idea/workspace.xml` to reflect newly added files and related configurations." />
     <MESSAGE value="Introduce multilingual support and enhance client home structure&#10;&#10;- Added `LanguageSwitcher.tsx` for selecting application language.&#10;- Implemented `LanguageContext.tsx` for centralized language management.&#10;- Created `translations.ts` to store multilingual content.&#10;- Developed `ClientHome.tsx` with" />
-    <option name="LAST_COMMIT_MESSAGE" value="Introduce multilingual support and enhance client home structure&#10;&#10;- Added `LanguageSwitcher.tsx` for selecting application language.&#10;- Implemented `LanguageContext.tsx` for centralized language management.&#10;- Created `translations.ts` to store multilingual content.&#10;- Developed `ClientHome.tsx` with" />
+    <MESSAGE value="Introduce multilingual support and enhance client home structure&#10;&#10;- Added `LanguageSwitcher.tsx` for selecting application language.&#10;- Implemented `LanguageContext.tsx` for centralized language management.&#10;- Created `translations.ts` to store multilingual content.&#10;- Developed `ClientHome.tsx` with` to account for new files and configurations." />
+    <MESSAGE value="Add cookie consent banner with multilingual support&#10;&#10;- Implemented `CookieConsent.tsx` for user privacy notifications and cookie preferences.&#10;- Extended `translations.ts` to include multilingual content for cookie consent.&#10;- Updated `ClientHome.tsx` to integrate the cookie consent banner.&#10;- Modified `.idea/workspace.xml` to reflect related changes." />
+    <option name="LAST_COMMIT_MESSAGE" value="Add cookie consent banner with multilingual support&#10;&#10;- Implemented `CookieConsent.tsx` for user privacy notifications and cookie preferences.&#10;- Extended `translations.ts` to include multilingual content for cookie consent.&#10;- Updated `ClientHome.tsx` to integrate the cookie consent banner.&#10;- Modified `.idea/workspace.xml` to reflect related changes." />
   </component>
 </project>

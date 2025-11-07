@@ -34,7 +34,7 @@ export default function LanguageSwitcher(): JSX.Element {
             {/* Trigger Button */}
             <button
                 onClick={() => setIsOpen(!isOpen)}
-                className="flex items-center gap-2 px-3 py-2 bg-gray-900 hover:bg-gray-800 border border-gray-700 hover:border-purple-500 rounded-lg transition-all text-gray-300 hover:text-white"
+                className="flex items-center gap-2 px-3 py-2 bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 border border-gray-300 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-500 rounded-lg transition-all text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white"
             >
                 <span className="text-xl">{currentLang.flag}</span>
                 <span className="hidden sm:inline text-sm font-medium">{currentLang.name}</span>
@@ -51,15 +51,15 @@ export default function LanguageSwitcher(): JSX.Element {
                     />
 
                     {/* Menu */}
-                    <div className="absolute right-0 mt-2 w-48 bg-gray-900 border border-gray-700 rounded-lg shadow-xl overflow-hidden z-50">
+                    <div className="absolute right-0 mt-2 w-48 bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-lg shadow-xl overflow-hidden z-50">
                         {languages.map((lang) => (
                             <button
                                 key={lang.code}
                                 onClick={() => handleLanguageChange(lang.code)}
                                 className={`w-full flex items-center gap-3 px-4 py-3 text-left transition-colors ${
                                     language === lang.code
-                                        ? 'bg-purple-600 text-white'
-                                        : 'text-gray-300 hover:bg-gray-800 hover:text-white'
+                                        ? 'bg-blue-600 dark:bg-blue-600 text-white'
+                                        : 'text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-gray-900 dark:hover:text-white'
                                 }`}
                             >
                                 <span className="text-2xl">{lang.flag}</span>

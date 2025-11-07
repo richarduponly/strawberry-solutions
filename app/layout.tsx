@@ -105,7 +105,19 @@ export default function RootLayout({ children }: RootLayoutProps): JSX.Element {
             <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
             <link rel="manifest" href="/manifest.json" />
             <meta name="theme-color" content="#000000" />
-            <meta name="color-scheme" content="dark" />
+            <meta name="color-scheme" content="dark light" />
+            <script dangerouslySetInnerHTML={{
+                __html: `
+                        try {
+                            const theme = localStorage.getItem('theme');
+                            if (theme === 'dark') {
+                                document.documentElement.classList.add('dark');
+                            } else {
+                                document.documentElement.classList.remove('dark');
+                            }
+                        } catch (e) {}
+                    `
+            }} />
         </head>
         <body className={inter.className}>
         {children}

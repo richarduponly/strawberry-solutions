@@ -29,15 +29,53 @@
     animation: slide-up 0.8s ease-out 0.2s both;
 }
 
-/* Custom scrollbar */
-::-webkit-scrollbar { width: 10px; }
-::-webkit-scrollbar-track { background: #0a0a0a; }
-::-webkit-scrollbar-thumb { background: #1f1f1f; border-radius: 5px; }
-::-webkit-scrollbar-thumb:hover { background: #2a2a2a; }
+.animate-slide-up-delay-2 {
+    animation: slide-up 0.8s ease-out 0.4s both;
+}
+
+/* Custom scrollbar - Theme aware */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    @apply bg-gray-100 dark:bg-gray-950;
+}
+
+::-webkit-scrollbar-thumb {
+    @apply bg-gray-300 dark:bg-gray-800 rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-400 dark:bg-gray-700;
+}
 
 /* Base styles */
-html { scroll-behavior: smooth; }
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    background-color: #000000;
-    color: #f3f4f6;
+    @apply bg-white dark:bg-black text-gray-900 dark:text-gray-100;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Selection colors */
+::selection {
+    @apply bg-blue-200 dark:bg-blue-900 text-gray-900 dark:text-white;
+}
+
+::-moz-selection {
+    @apply bg-blue-200 dark:bg-blue-900 text-gray-900 dark:text-white;
+}
+
+/* Focus styles */
+a:focus-visible,
+button:focus-visible {
+    @apply outline-2 outline-blue-500 outline-offset-2;
+}
+
+/* Smooth transitions */
+a, button {
+    transition: all 0.2s ease-in-out;
 }
